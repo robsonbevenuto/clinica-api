@@ -46,6 +46,7 @@ model Paciente {
 model Consulta {
   id          Int       @id @default(autoincrement())
   data        DateTime  @db.Timestamp(6)
+  turno       String?   @db.VarChar(20)   
   medicoId    Int       @map("medico_id")
   pacienteId  Int       @map("paciente_id")
   status      String?   @default("agendada") @db.VarChar(20)
